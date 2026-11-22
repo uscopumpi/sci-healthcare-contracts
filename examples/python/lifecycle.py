@@ -745,6 +745,8 @@ async def main() -> None:
 
 if __name__ == "__main__":
     import asyncio
+import utils.transport
+import utils.session
     load_dotenv()
     try:
         asyncio.run(main())
